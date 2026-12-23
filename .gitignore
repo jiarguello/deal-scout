@@ -1,0 +1,9 @@
+/deal-scout
+/bin/
+*.exe
+coverage.out
+
+# Segredos nunca entram no Git.
+.env
+.env.*
+!.env.example

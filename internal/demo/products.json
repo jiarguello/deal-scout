@@ -1,0 +1,11 @@
+[
+  {"id": "1", "title": "Fone Bluetooth Exemplo", "price_cents": 17900, "original_cents": 29900, "shipping_cents": 0,
+   "past_cents": [22900, 22900, 21900, 22900, 23900, 22900, 22900, 21900]},
+  {"id": "2", "title": "TV 50 Polegadas Exemplo", "price_cents": 219900, "original_cents": 399900, "shipping_cents": 0,
+   "past_cents": [219900, 219900, 219900, 219900, 219900, 219900, 219900, 219900]},
+  {"id": "3", "title": "Fritadeira Sem Óleo Exemplo 4L", "price_cents": 29900, "original_cents": 49900, "shipping_cents": 1990},
+  {"id": "4", "title": "Mouse Sem Fio Exemplo", "price_cents": 9990, "original_cents": null, "shipping_cents": null},
+  {"id": "5", "title": "Notebook Exemplo (Usado)", "price_cents": 279900, "original_cents": 399900, "shipping_cents": 0},
+  {"id": "6", "title": "Panelas Exemplo 5 Peças", "price_cents": 34900, "original_cents": 99900, "shipping_cents": null,
+   "past_cents": [41900, 39900, 41900, 42900, 41900, 34500, 41900]}
+]
