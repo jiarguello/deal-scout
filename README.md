@@ -2,7 +2,7 @@
 
 Busca ofertas, guarda o preço de cada dia e sugere só o que está barato de verdade. Nada é publicado sem a aprovação de uma pessoa.
 
-**Estado:** primeira etapa. O fluxo completo funciona pela linha de comando, com uma loja fictícia. A ligação com lojas reais vem na próxima etapa.
+**Estado:** primeira etapa. O fluxo completo funciona pela linha de comando, com uma loja fictícia. A arquitetura e o escopo da V1.0 estão [em revisão](docs/v1.md).
 
 ## O problema
 

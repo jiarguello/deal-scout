@@ -12,24 +12,34 @@ Exercícios:
 - [ ] Adicione o comando `historico <número>`, que mostra os preços por dia de uma oferta.
 - [ ] Explique em inglês, em dois minutos, por que `Approve` não consulta o estado antes de gravar.
 
-## 2. Primeira loja real
+As etapas 2 a 4 levam à [V1.0](v1.md) e ainda são uma proposta.
 
-- [ ] Confirmar as regras da loja sobre guardar preços.
-- [ ] Implementar `curation.Source` com a API oficial, com tempo limite e limite de chamadas.
-- [ ] Guardar as credenciais fora do código e dos registros.
+## 2. Aprovação pelo Telegram, com a loja fictícia
+
+Vem antes da loja real porque não depende da liberação de ninguém.
+
+- [ ] Separar a aprovação em uma interface e manter a linha de comando funcionando.
+- [ ] Enviar cada sugestão com botões e guardar a data de envio.
+- [ ] Reenviar o que ficou sem data de envio.
+- [ ] Aceitar só o usuário autorizado, em conversa privada.
 - [ ] Conferir o preço de novo no momento da aprovação.
+- [ ] Retirar o token de erros e registros, com teste.
 
-## 3. Aprovação pelo Telegram
+## 3. Primeira loja real
 
-- [ ] Enviar cada sugestão com botões de aprovar e recusar.
-- [ ] Aceitar só o usuário autorizado.
-- [ ] Receber o link de afiliado como resposta à mensagem.
+- [ ] Pedir o acesso à API. Pode começar já, em paralelo à etapa 2.
+- [ ] Confirmar as regras da loja sobre guardar preços.
+- [ ] Implementar `curation.Source`, com tempo limite, novas tentativas e teto de chamadas.
+- [ ] Gerar o link de afiliado na aprovação.
+- [ ] Limitar a 5 sugestões por busca, as maiores quedas primeiro.
 
 ## 4. Rodar sozinho
 
-- [ ] Agendar a busca.
+- [ ] Agendar a busca e o resumo diário.
+- [ ] Avisar após 24 horas sem busca concluída.
 - [ ] Usar no banco um usuário com permissão mínima.
 - [ ] Fazer backup e testar a restauração.
+- [ ] Rodar 7 dias seguidos e conferir a lista da V1.0.
 
 ## Depois
 

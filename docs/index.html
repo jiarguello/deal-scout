@@ -137,7 +137,7 @@ go run ./cmd/deal-scout pendentes</code></pre>
 <p>O código da primeira etapa foi escrito com apoio do Claude, uma IA da Anthropic. Os commits registram essa participação.</p>
 </div>
 <dl>
-<div><dt>Escopo antes de tela</dt><dd>A primeira entrega é só o back-end, com o fluxo inteiro funcionando. Loja real, Telegram e agendamento vêm depois, um por vez.</dd></div>
+<div><dt>Escopo antes de tela</dt><dd>A primeira entrega é só o back-end, com o fluxo inteiro funcionando. Telegram, loja real e agendamento vêm depois, um por vez.</dd></div>
 <div><dt>Risco tratado como requisito</dt><dd>Um preço errado prejudica quem confia no canal. Por isso nada sai sem aprovação, e todo texto começa com o aviso de publicidade.</dd></div>
 <div><dt>Decisões com alternativas</dt><dd>Os registros dizem o que foi escolhido, o que foi descartado e qual é o custo. <a href="https://github.com/jiarguello/deal-scout/tree/main/docs/adr">Ler as decisões</a></dd></div>
 </dl>
@@ -150,7 +150,7 @@ go run ./cmd/deal-scout pendentes</code></pre>
 <div><div class="box"><h3>Linha de comando</h3><p><code>cmd/deal-scout</code><br>Poderá dar lugar ao Telegram sem mudar as regras.</p></div></div>
 <div class="box core"><h3>Fluxo</h3><p><code>internal/curation</code><br>Da busca à aprovação. Define as interfaces que loja e banco implementam.</p>
 <div class="box"><h3>Regras</h3><p><code>internal/deal</code><br>Preço, histórico, avaliação e texto.</p></div></div>
-<div><div class="box"><h3>Loja</h3><p><code>internal/demo</code><br>Fictícia hoje; API oficial na próxima etapa.</p></div><div class="box"><h3>Banco</h3><p><code>internal/postgres</code><br>SQL escrito à mão e migrações.</p></div></div>
+<div><div class="box"><h3>Loja</h3><p><code>internal/demo</code><br>Fictícia hoje; depois, uma API oficial.</p></div><div class="box"><h3>Banco</h3><p><code>internal/postgres</code><br>SQL escrito à mão e migrações.</p></div></div>
 </div>
 <dl>
 <div><dt>Dois toques ao mesmo tempo aprovam uma vez só</dt><dd>Conferir o estado e gravar são um único <code>UPDATE</code>. Um teste dispara aprovações simultâneas em um PostgreSQL real. <a href="https://github.com/jiarguello/deal-scout/blob/main/docs/adr/0003-aprovacao-humana.md">Decisão 3</a></dd></div>
@@ -165,13 +165,13 @@ go run ./cmd/deal-scout pendentes</code></pre>
 <h2>Uma etapa pronta, três pela frente</h2>
 <ol class="stages">
 <li class="done"><span class="state">Pronta</span><h3>Fluxo completo</h3><p>Loja fictícia, histórico, avaliação e aprovação pela linha de comando.</p></li>
-<li><span class="state">Próxima</span><h3>Primeira loja real</h3><p>API oficial, depois de confirmar as regras da loja sobre guardar preços.</p></li>
-<li><span class="state">Depois</span><h3>Aprovação pelo Telegram</h3><p>Botões de aprovar e recusar, só para o usuário autorizado.</p></li>
+<li><span class="state">Próxima</span><h3>Aprovação pelo Telegram</h3><p>Botões de aprovar e recusar, só para o usuário autorizado.</p></li>
+<li><span class="state">Depois</span><h3>Primeira loja real</h3><p>API oficial, depois de confirmar as regras da loja sobre guardar preços.</p></li>
 <li><span class="state">Depois</span><h3>Rodar sozinho</h3><p>Busca agendada, permissão mínima no banco e backup testado.</p></li>
 </ol>
 </div></section>
 </main>
-<footer><a href="https://github.com/jiarguello/deal-scout">Código no GitHub</a><a href="https://github.com/jiarguello">Perfil de jiarguello</a><a href="https://github.com/jiarguello/deal-scout/blob/main/docs/etapas.md">Etapas e exercícios</a></footer>
+<footer><a href="https://github.com/jiarguello/deal-scout">Código no GitHub</a><a href="https://github.com/jiarguello">Perfil de jiarguello</a><a href="https://github.com/jiarguello/deal-scout/blob/main/docs/v1.md">Arquitetura da V1.0</a><a href="https://github.com/jiarguello/deal-scout/blob/main/docs/etapas.md">Etapas e exercícios</a></footer>
 
 <script>{
 // Mesmos dados de internal/demo/products.json, em reais, do dia mais antigo ao mais recente.
