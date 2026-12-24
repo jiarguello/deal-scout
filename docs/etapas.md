@@ -12,7 +12,7 @@ Exercícios:
 - [ ] Adicione o comando `historico <número>`, que mostra os preços por dia de uma oferta.
 - [ ] Explique em inglês, em dois minutos, por que `Approve` não consulta o estado antes de gravar.
 
-As etapas 2 a 4 levam à [V1.0](v1.md) e ainda são uma proposta.
+As etapas 2 a 4 levam à [V1.0](v1.md) e seguem o desenho em revisão.
 
 ## 2. Aprovação pelo Telegram, com a loja fictícia
 
@@ -21,24 +21,28 @@ Vem antes da loja real porque não depende de regra nem de acesso de terceiros.
 - [ ] Separar a aprovação em uma interface e manter a linha de comando funcionando.
 - [ ] Enviar cada sugestão e guardar a data de envio.
 - [ ] Reenviar o que ficou sem data de envio.
-- [ ] Aprovar quando a pessoa responde com o link; recusar com um botão.
+- [ ] Aprovar e recusar com um toque.
 - [ ] Aceitar só o usuário autorizado, em conversa privada.
 - [ ] Conferir o preço de novo no momento da aprovação.
 - [ ] Retirar o token de erros e registros, com teste.
 
-## 3. Mercado Livre
+## 3. Shopee
 
-- [ ] Ler os termos brasileiros sobre guardar preços. Pode começar já, e o resultado pode mudar a etapa.
-- [ ] Autorizar o acesso e guardar cada renovação.
+- [ ] Ler as regras da Open API sobre guardar dados, na área logada. O resultado pode mudar a etapa.
+- [x] Fazer uma chamada real: 20 produtos vieram com preço, desconto, comissão e link.
+- [ ] Testar a consulta do preço atual de um produto só.
 - [ ] Implementar `curation.Source`, com tempo limite, novas tentativas e teto de chamadas.
-- [ ] Limitar a 5 sugestões por busca, as maiores quedas primeiro.
+- [ ] Guardar e comparar o maior preço da faixa.
+- [ ] Ordenar pela queda de preço, desempatar pela comissão e limitar a 5 sugestões por busca.
+- [ ] Montar o texto no [modelo do canal](v1.md#o-texto-do-canal).
 
 ## 4. Rodar sozinho no Mac Mini
 
 - [ ] Confirmar modelo, memória e saúde do disco.
 - [ ] Copiar o que estiver na máquina e instalar o sistema.
 - [ ] Rodar em contêiner, com as camadas de segurança da V1.0.
-- [ ] Agendar a busca e o resumo diário, com aviso após 24 horas sem busca concluída.
+- [ ] Agendar a busca.
+- [ ] Enviar métricas para a VPS e criar os alertas.
 - [ ] Fazer a cópia diária cifrada e testar a restauração.
 - [ ] Tirar da tomada e ver se tudo volta.
 - [ ] Rodar 7 dias seguidos e conferir a lista da V1.0.
@@ -46,6 +50,8 @@ Vem antes da loja real porque não depende de regra nem de acesso de terceiros.
 ## Depois
 
 - Alertas pessoais, como "TV de 50 polegadas até R$ 2.000".
+- Mercado Livre como segunda loja.
+- Sugestão de título por IA, sempre revisada por uma pessoa.
 - Cupons da Shopee:
   1. buscar os cupons ativos;
   2. conferir se cada um vale para o produto e para o preço atual;
