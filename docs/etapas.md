@@ -34,4 +34,3 @@ Exercícios:
 ## Depois
 
 - Alertas pessoais, como "TV de 50 polegadas até R$ 2.000".
-- Página de apresentação.

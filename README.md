@@ -58,3 +58,7 @@ Os testes do banco usam um PostgreSQL real e são pulados sem a variável `TEST_
 | `cmd/deal-scout` | Linha de comando |
 
 As decisões estão em [docs/adr](docs/adr), e os próximos passos em [docs/etapas.md](docs/etapas.md).
+
+## Licença
+
+[MIT](LICENSE). A fonte Geist, usada na página em `docs/`, segue a [SIL Open Font License](docs/fonts/LICENSE.txt).
