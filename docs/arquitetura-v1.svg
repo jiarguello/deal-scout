@@ -1,77 +1,88 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 930" role="img" aria-labelledby="t d">
 <title id="t">Arquitetura da V1.0 do Deal Scout</title>
-<desc id="d">Um programa em Go liga a API da loja, o PostgreSQL e o Telegram. A pessoa aprova no Telegram e cola o texto no canal do WhatsApp. Seis controles aparecem numerados.</desc>
+<desc id="d">Um Mac Mini em casa roda um programa em Go e o PostgreSQL. O programa busca ofertas no Mercado Livre e conversa com a pessoa pelo Telegram. A pessoa cola o texto no canal do WhatsApp. Uma cópia diária cifrada sai da máquina. Oito controles aparecem numerados.</desc>
 <defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#0c0d0e"/></marker></defs>
 <style>text{font-family:Geist,"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;fill:#0c0d0e}.h{font-size:18px;font-weight:600}.s{font-size:15px;fill:#3f4349}.l{font-size:17px}.w{fill:#fff}.n{font-size:15px;font-weight:700}</style>
-<rect width="1200" height="840" fill="#e9eaec"/>
-<text x="30" y="42" class="s" text-anchor="start">Fora do nosso controle</text>
-<text x="960" y="42" class="s" text-anchor="start">Fora do nosso controle</text>
-<rect x="290" y="60" width="620" height="452" rx="5" fill="#fff" stroke="#0c0d0e" stroke-width="2.5"/>
-<text x="304" y="87" class="h">Deal Scout, um único programa em Go</text>
-<rect x="30" y="250" width="180" height="90" rx="5" fill="#d8dadd" stroke="#0c0d0e" stroke-width="1.5"/>
-<text x="44" y="277" class="h">API da loja</text>
-<text x="44" y="299" class="s">Ofertas, preços e</text>
-<text x="44" y="318" class="s">link de afiliado</text>
-<rect x="315" y="250" width="160" height="90" rx="5" fill="#fff" stroke="#0c0d0e" stroke-width="1.5"/>
-<text x="329" y="277" class="h">Loja</text>
-<text x="329" y="299" class="s">Traduz a API para</text>
-<text x="329" y="318" class="s">uma oferta comum</text>
-<rect x="500" y="105" width="200" height="72" rx="5" fill="#fff" stroke="#0c0d0e" stroke-width="1.5"/>
-<text x="514" y="132" class="h">Agendador</text>
-<text x="514" y="154" class="s">Dispara cada busca</text>
-<rect x="500" y="215" width="200" height="190" rx="5" fill="#fff" stroke="#0c0d0e" stroke-width="2.5"/>
-<text x="514" y="242" class="h">Fluxo</text>
-<text x="514" y="264" class="s">Da busca à decisão</text>
-<rect x="515" y="300" width="170" height="90" rx="5" fill="#fff" stroke="#ff4f00" stroke-width="2"/>
-<text x="529" y="327" class="h">Regras</text>
-<text x="529" y="349" class="s">Avalia sem tocar</text>
-<text x="529" y="368" class="s">em banco nem rede</text>
-<rect x="725" y="250" width="160" height="90" rx="5" fill="#fff" stroke="#0c0d0e" stroke-width="1.5"/>
-<text x="739" y="277" class="h">Aprovação</text>
-<text x="739" y="299" class="s">Botões, avisos e</text>
-<text x="739" y="318" class="s">texto final</text>
-<rect x="500" y="440" width="200" height="54" rx="5" fill="#fff" stroke="#0c0d0e" stroke-width="1.5"/>
-<text x="514" y="467" class="h">Banco</text>
-<rect x="500" y="580" width="200" height="72" rx="5" fill="#d8dadd" stroke="#0c0d0e" stroke-width="1.5"/>
-<text x="514" y="607" class="h">PostgreSQL</text>
-<text x="514" y="629" class="s">Preços e decisões</text>
-<rect x="960" y="250" width="210" height="90" rx="5" fill="#d8dadd" stroke="#0c0d0e" stroke-width="1.5"/>
-<text x="974" y="277" class="h">Telegram</text>
-<text x="974" y="299" class="s">Conversa privada</text>
-<text x="974" y="318" class="s">com o bot</text>
-<rect x="960" y="415" width="210" height="72" rx="5" fill="#0c0d0e" stroke="#0c0d0e" stroke-width="1.5"/>
-<text x="974" y="442" class="h w">Pessoa</text>
-<text x="974" y="464" class="s w">Aprova ou recusa</text>
-<rect x="960" y="580" width="210" height="72" rx="5" fill="#d8dadd" stroke="#0c0d0e" stroke-width="1.5"/>
-<text x="974" y="607" class="h">Canal do WhatsApp</text>
-<text x="974" y="629" class="s">Quem segue as ofertas</text>
-<path d="M313 295H214" fill="none" stroke="#0c0d0e" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
-<path d="M498 295H479" fill="none" stroke="#0c0d0e" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
-<path d="M600 177V211" fill="none" stroke="#0c0d0e" stroke-width="2" marker-end="url(#a)"/>
-<path d="M702 295H721" fill="none" stroke="#0c0d0e" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
-<path d="M600 407V436" fill="none" stroke="#0c0d0e" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
-<path d="M600 496V576" fill="none" stroke="#0c0d0e" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
-<path d="M887 295H956" fill="none" stroke="#0c0d0e" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
-<path d="M1065 342V411" fill="none" stroke="#0c0d0e" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
-<path d="M1065 489V576" fill="none" stroke="#0c0d0e" stroke-width="2" marker-end="url(#a)"/>
-<text x="1077" y="538" class="s" text-anchor="start">cola à mão</text>
-<circle cx="262" cy="272" r="14" fill="#ff4f00"/><text x="262" y="277" text-anchor="middle" class="n">1</text>
-<circle cx="700" cy="105" r="14" fill="#ff4f00"/><text x="700" y="110" text-anchor="middle" class="n">2</text>
-<circle cx="700" cy="215" r="14" fill="#ff4f00"/><text x="700" y="220" text-anchor="middle" class="n">3</text>
-<circle cx="885" cy="250" r="14" fill="#ff4f00"/><text x="885" y="255" text-anchor="middle" class="n">4</text>
-<circle cx="922" cy="272" r="14" fill="#ff4f00"/><text x="922" y="277" text-anchor="middle" class="n">5</text>
-<circle cx="624" cy="548" r="14" fill="#ff4f00"/><text x="624" y="553" text-anchor="middle" class="n">6</text>
-<line x1="30" x2="1170" y1="700" y2="700" stroke="#0c0d0e"/>
-<circle cx="44" cy="732" r="14" fill="#ff4f00"/><text x="44" y="737" text-anchor="middle" class="n">1</text>
-<text x="70" y="737" class="l">Tempo limite, novas tentativas e teto de chamadas</text>
-<circle cx="614" cy="732" r="14" fill="#ff4f00"/><text x="614" y="737" text-anchor="middle" class="n">2</text>
-<text x="640" y="737" class="l">Aviso quando a busca para de funcionar</text>
-<circle cx="44" cy="772" r="14" fill="#ff4f00"/><text x="44" y="777" text-anchor="middle" class="n">3</text>
-<text x="70" y="777" class="l">Preço conferido de novo antes de aprovar</text>
-<circle cx="614" cy="772" r="14" fill="#ff4f00"/><text x="614" y="777" text-anchor="middle" class="n">4</text>
-<text x="640" y="777" class="l">Só a pessoa autorizada decide</text>
-<circle cx="44" cy="812" r="14" fill="#ff4f00"/><text x="44" y="817" text-anchor="middle" class="n">5</text>
-<text x="70" y="817" class="l">Sugestão reenviada se o envio falhar</text>
-<circle cx="614" cy="812" r="14" fill="#ff4f00"/><text x="614" y="817" text-anchor="middle" class="n">6</text>
-<text x="640" y="817" class="l">Cada oferta é decidida uma única vez</text>
+<rect width="1200" height="930" fill="#e9eaec"/>
+<rect x="265" y="20" width="670" height="690" rx="5" fill="#f6f7f8" stroke="#0c0d0e" stroke-width="2"/>
+<text x="279" y="47" class="h">Mac Mini em casa, sem porta aberta para a internet</text>
+<rect x="290" y="62" width="620" height="462" rx="5" fill="#fff" stroke="#0c0d0e" stroke-width="2.5"/>
+<text x="304" y="89" class="h">Deal Scout, um único programa em Go</text>
+<rect x="25" y="260" width="185" height="90" rx="5" fill="#d8dadd" stroke="#0c0d0e" stroke-width="1.5"/>
+<text x="39" y="287" class="h">Mercado Livre</text>
+<text x="39" y="309" class="s">API oficial: ofertas</text>
+<text x="39" y="328" class="s">e preços</text>
+<rect x="315" y="260" width="160" height="90" rx="5" fill="#fff" stroke="#0c0d0e" stroke-width="1.5"/>
+<text x="329" y="287" class="h">Loja</text>
+<text x="329" y="309" class="s">Traduz a API para</text>
+<text x="329" y="328" class="s">uma oferta comum</text>
+<rect x="500" y="115" width="200" height="72" rx="5" fill="#fff" stroke="#0c0d0e" stroke-width="1.5"/>
+<text x="514" y="142" class="h">Agendador</text>
+<text x="514" y="164" class="s">Dispara cada busca</text>
+<rect x="500" y="225" width="200" height="190" rx="5" fill="#fff" stroke="#0c0d0e" stroke-width="2.5"/>
+<text x="514" y="252" class="h">Fluxo</text>
+<text x="514" y="274" class="s">Da busca à decisão</text>
+<rect x="515" y="310" width="170" height="90" rx="5" fill="#fff" stroke="#ff4f00" stroke-width="2"/>
+<text x="529" y="337" class="h">Regras</text>
+<text x="529" y="359" class="s">Avalia sem tocar</text>
+<text x="529" y="378" class="s">em banco nem rede</text>
+<rect x="725" y="260" width="160" height="90" rx="5" fill="#fff" stroke="#0c0d0e" stroke-width="1.5"/>
+<text x="739" y="287" class="h">Aprovação</text>
+<text x="739" y="309" class="s">Avisos, link e</text>
+<text x="739" y="328" class="s">texto final</text>
+<rect x="500" y="450" width="200" height="54" rx="5" fill="#fff" stroke="#0c0d0e" stroke-width="1.5"/>
+<text x="514" y="477" class="h">Banco</text>
+<rect x="500" y="600" width="200" height="72" rx="5" fill="#d8dadd" stroke="#0c0d0e" stroke-width="1.5"/>
+<text x="514" y="627" class="h">PostgreSQL</text>
+<text x="514" y="649" class="s">Preços e decisões</text>
+<rect x="25" y="600" width="185" height="72" rx="5" fill="#d8dadd" stroke="#0c0d0e" stroke-width="1.5"/>
+<text x="39" y="627" class="h">Cópia diária</text>
+<text x="39" y="649" class="s">Cifrada e externa</text>
+<rect x="975" y="260" width="200" height="90" rx="5" fill="#d8dadd" stroke="#0c0d0e" stroke-width="1.5"/>
+<text x="989" y="287" class="h">Telegram</text>
+<text x="989" y="309" class="s">Conversa privada</text>
+<text x="989" y="328" class="s">com o bot</text>
+<rect x="975" y="430" width="200" height="90" rx="5" fill="#0c0d0e" stroke="#0c0d0e" stroke-width="1.5"/>
+<text x="989" y="457" class="h w">Pessoa</text>
+<text x="989" y="479" class="s w">Gera o link, aprova</text>
+<text x="989" y="498" class="s w">ou recusa</text>
+<rect x="975" y="600" width="200" height="72" rx="5" fill="#d8dadd" stroke="#0c0d0e" stroke-width="1.5"/>
+<text x="989" y="627" class="h">Canal do WhatsApp</text>
+<text x="989" y="649" class="s">Quem segue as ofertas</text>
+<path d="M313 305H214" fill="none" stroke="#0c0d0e" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M498 305H479" fill="none" stroke="#0c0d0e" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M600 187V221" fill="none" stroke="#0c0d0e" stroke-width="2" marker-end="url(#a)"/>
+<path d="M702 305H721" fill="none" stroke="#0c0d0e" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M600 417V446" fill="none" stroke="#0c0d0e" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M600 506V596" fill="none" stroke="#0c0d0e" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M887 305H971" fill="none" stroke="#0c0d0e" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M1075 352V426" fill="none" stroke="#0c0d0e" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M1075 522V596" fill="none" stroke="#0c0d0e" stroke-width="2" marker-end="url(#a)"/>
+<path d="M498 636H214" fill="none" stroke="#0c0d0e" stroke-width="2" marker-end="url(#a)"/>
+<text x="1087" y="564" class="s">cola à mão</text>
+<circle cx="238" cy="282" r="14" fill="#ff4f00"/><text x="238" y="287" text-anchor="middle" class="n">1</text>
+<circle cx="700" cy="115" r="14" fill="#ff4f00"/><text x="700" y="120" text-anchor="middle" class="n">2</text>
+<circle cx="700" cy="225" r="14" fill="#ff4f00"/><text x="700" y="230" text-anchor="middle" class="n">3</text>
+<circle cx="885" cy="260" r="14" fill="#ff4f00"/><text x="885" y="265" text-anchor="middle" class="n">4</text>
+<circle cx="953" cy="282" r="14" fill="#ff4f00"/><text x="953" y="287" text-anchor="middle" class="n">5</text>
+<circle cx="624" cy="560" r="14" fill="#ff4f00"/><text x="624" y="565" text-anchor="middle" class="n">6</text>
+<circle cx="475" cy="260" r="14" fill="#ff4f00"/><text x="475" y="265" text-anchor="middle" class="n">7</text>
+<circle cx="238" cy="612" r="14" fill="#ff4f00"/><text x="238" y="617" text-anchor="middle" class="n">8</text>
+<line x1="25" x2="1175" y1="745" y2="745" stroke="#0c0d0e"/>
+<circle cx="39" cy="780" r="14" fill="#ff4f00"/><text x="39" y="785" text-anchor="middle" class="n">1</text>
+<text x="65" y="785" class="l">Tempo limite, novas tentativas e teto de chamadas</text>
+<circle cx="614" cy="780" r="14" fill="#ff4f00"/><text x="614" y="785" text-anchor="middle" class="n">2</text>
+<text x="640" y="785" class="l">Aviso quando a busca para de funcionar</text>
+<circle cx="39" cy="820" r="14" fill="#ff4f00"/><text x="39" y="825" text-anchor="middle" class="n">3</text>
+<text x="65" y="825" class="l">Preço conferido de novo antes de aprovar</text>
+<circle cx="614" cy="820" r="14" fill="#ff4f00"/><text x="614" y="825" text-anchor="middle" class="n">4</text>
+<text x="640" y="825" class="l">Só a pessoa autorizada decide</text>
+<circle cx="39" cy="860" r="14" fill="#ff4f00"/><text x="39" y="865" text-anchor="middle" class="n">5</text>
+<text x="65" y="865" class="l">Sugestão reenviada se o envio falhar</text>
+<circle cx="614" cy="860" r="14" fill="#ff4f00"/><text x="614" y="865" text-anchor="middle" class="n">6</text>
+<text x="640" y="865" class="l">Cada oferta é decidida uma única vez</text>
+<circle cx="39" cy="900" r="14" fill="#ff4f00"/><text x="39" y="905" text-anchor="middle" class="n">7</text>
+<text x="65" y="905" class="l">Acesso à loja guardado a cada renovação</text>
+<circle cx="614" cy="900" r="14" fill="#ff4f00"/><text x="614" y="905" text-anchor="middle" class="n">8</text>
+<text x="640" y="905" class="l">Cópia restaurada em teste, não só guardada</text>
 </svg>

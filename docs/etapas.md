@@ -16,29 +16,31 @@ As etapas 2 a 4 levam à [V1.0](v1.md) e ainda são uma proposta.
 
 ## 2. Aprovação pelo Telegram, com a loja fictícia
 
-Vem antes da loja real porque não depende da liberação de ninguém.
+Vem antes da loja real porque não depende de regra nem de acesso de terceiros.
 
 - [ ] Separar a aprovação em uma interface e manter a linha de comando funcionando.
-- [ ] Enviar cada sugestão com botões e guardar a data de envio.
+- [ ] Enviar cada sugestão e guardar a data de envio.
 - [ ] Reenviar o que ficou sem data de envio.
+- [ ] Aprovar quando a pessoa responde com o link; recusar com um botão.
 - [ ] Aceitar só o usuário autorizado, em conversa privada.
 - [ ] Conferir o preço de novo no momento da aprovação.
 - [ ] Retirar o token de erros e registros, com teste.
 
-## 3. Primeira loja real
+## 3. Mercado Livre
 
-- [ ] Pedir o acesso à API. Pode começar já, em paralelo à etapa 2.
-- [ ] Confirmar as regras da loja sobre guardar preços.
+- [ ] Ler os termos brasileiros sobre guardar preços. Pode começar já, e o resultado pode mudar a etapa.
+- [ ] Autorizar o acesso e guardar cada renovação.
 - [ ] Implementar `curation.Source`, com tempo limite, novas tentativas e teto de chamadas.
-- [ ] Gerar o link de afiliado na aprovação.
 - [ ] Limitar a 5 sugestões por busca, as maiores quedas primeiro.
 
-## 4. Rodar sozinho
+## 4. Rodar sozinho no Mac Mini
 
-- [ ] Agendar a busca e o resumo diário.
-- [ ] Avisar após 24 horas sem busca concluída.
-- [ ] Usar no banco um usuário com permissão mínima.
-- [ ] Fazer backup e testar a restauração.
+- [ ] Confirmar modelo, memória e saúde do disco.
+- [ ] Copiar o que estiver na máquina e instalar o sistema.
+- [ ] Rodar em contêiner, com as camadas de segurança da V1.0.
+- [ ] Agendar a busca e o resumo diário, com aviso após 24 horas sem busca concluída.
+- [ ] Fazer a cópia diária cifrada e testar a restauração.
+- [ ] Tirar da tomada e ver se tudo volta.
 - [ ] Rodar 7 dias seguidos e conferir a lista da V1.0.
 
 ## Depois
