@@ -1,5 +1,7 @@
 # 5. Mercado Livre como primeira loja
 
+**Substituída pela [decisão 6](0006-shopee-primeiro.md).**
+
 ## Contexto
 
 A V1.0 precisa de uma loja real. As duas candidatas são Mercado Livre e Shopee.
