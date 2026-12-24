@@ -46,3 +46,9 @@ Vem antes da loja real porque não depende de regra nem de acesso de terceiros.
 ## Depois
 
 - Alertas pessoais, como "TV de 50 polegadas até R$ 2.000".
+- Cupons da Shopee:
+  1. buscar os cupons ativos;
+  2. conferir se cada um vale para o produto e para o preço atual;
+  3. calcular o novo preço e mostrar o cupom no texto.
+
+  Antes de começar, é preciso achar uma fonte oficial de cupons: não encontramos esses dados na API de afiliados. O preço com cupom fica separado no histórico, para não parecer uma queda do preço normal.
