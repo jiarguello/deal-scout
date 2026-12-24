@@ -22,6 +22,8 @@ Vem antes da loja real porque não depende de regra nem de acesso de terceiros.
 - [ ] Enviar cada sugestão e guardar a data de envio.
 - [ ] Reenviar o que ficou sem data de envio.
 - [ ] Aprovar e recusar com um toque.
+- [ ] Trocar o título respondendo à sugestão, com nova prévia antes de aprovar.
+- [ ] Guardar vários títulos por produto e sugerir o menos usado recentemente.
 - [ ] Aceitar só o usuário autorizado, em conversa privada.
 - [ ] Conferir o preço de novo no momento da aprovação.
 - [ ] Retirar o token de erros e registros, com teste.
@@ -41,7 +43,7 @@ Vem antes da loja real porque não depende de regra nem de acesso de terceiros.
 - [ ] Confirmar modelo, memória e saúde do disco.
 - [ ] Copiar o que estiver na máquina e instalar o sistema.
 - [ ] Rodar em contêiner, com as camadas de segurança da V1.0.
-- [ ] Agendar a busca.
+- [ ] Agendar as buscas às 7h, 11h e 17h, no horário de São Paulo.
 - [ ] Enviar métricas para a VPS e criar os alertas.
 - [ ] Fazer a cópia diária cifrada e testar a restauração.
 - [ ] Tirar da tomada e ver se tudo volta.
@@ -51,7 +53,6 @@ Vem antes da loja real porque não depende de regra nem de acesso de terceiros.
 
 - Alertas pessoais, como "TV de 50 polegadas até R$ 2.000".
 - Mercado Livre como segunda loja.
-- Sugestão de título por IA, sempre revisada por uma pessoa.
 - Cupons da Shopee:
   1. buscar os cupons ativos;
   2. conferir se cada um vale para o produto e para o preço atual;

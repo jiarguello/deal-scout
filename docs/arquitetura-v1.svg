@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 930" role="img" aria-labelledby="t d">
 <title id="t">Arquitetura da V1.0 do Deal Scout</title>
-<desc id="d">Um Mac Mini em casa roda um programa em Go e o PostgreSQL. O programa busca ofertas na Shopee, conversa com a pessoa pelo Telegram, ainda a confirmar, e envia métricas para uma VPS. A pessoa cola o texto no canal do WhatsApp. Uma cópia diária cifrada sai da máquina. Oito controles aparecem numerados.</desc>
+<desc id="d">Um Mac Mini em casa roda um programa em Go e o PostgreSQL. O programa busca ofertas na Shopee, conversa com a pessoa pelo Telegram e envia métricas para uma VPS. A pessoa cola o texto no canal do WhatsApp. Uma cópia diária cifrada sai da máquina. Oito controles aparecem numerados.</desc>
 <defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#0c0d0e"/></marker></defs>
 <style>text{font-family:Geist,"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;fill:#0c0d0e}.h{font-size:18px;font-weight:600}.s{font-size:15px;fill:#3f4349}.l{font-size:17px}.w{fill:#fff}.n{font-size:15px;font-weight:700}</style>
 <rect width="1200" height="930" fill="#e9eaec"/>
@@ -18,7 +18,7 @@
 <text x="329" y="328" class="s">uma oferta comum</text>
 <rect x="500" y="115" width="200" height="72" rx="5" fill="#fff" stroke="#0c0d0e" stroke-width="1.5"/>
 <text x="514" y="142" class="h">Agendador</text>
-<text x="514" y="164" class="s">Dispara cada busca</text>
+<text x="514" y="164" class="s">Às 7h, 11h e 17h</text>
 <rect x="500" y="225" width="200" height="190" rx="5" fill="#fff" stroke="#0c0d0e" stroke-width="2.5"/>
 <text x="514" y="252" class="h">Fluxo</text>
 <text x="514" y="274" class="s">Da busca à decisão</text>
@@ -34,7 +34,7 @@
 <text x="514" y="477" class="h">Banco</text>
 <rect x="500" y="600" width="200" height="72" rx="5" fill="#d8dadd" stroke="#0c0d0e" stroke-width="1.5"/>
 <text x="514" y="627" class="h">PostgreSQL</text>
-<text x="514" y="649" class="s">Preços e decisões</text>
+<text x="514" y="649" class="s">Preços e títulos</text>
 <rect x="315" y="430" width="160" height="74" rx="5" fill="#fff" stroke="#0c0d0e" stroke-width="1.5"/>
 <text x="329" y="457" class="h">Métricas</text>
 <text x="329" y="479" class="s">Saem da máquina</text>
@@ -46,14 +46,14 @@
 <rect x="25" y="600" width="185" height="72" rx="5" fill="#d8dadd" stroke="#0c0d0e" stroke-width="1.5"/>
 <text x="39" y="627" class="h">Cópia diária</text>
 <text x="39" y="649" class="s">Cifrada e externa</text>
-<rect x="975" y="260" width="200" height="90" rx="5" fill="#d8dadd" stroke="#0c0d0e" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="975" y="260" width="200" height="90" rx="5" fill="#d8dadd" stroke="#0c0d0e" stroke-width="1.5"/>
 <text x="989" y="287" class="h">Telegram</text>
-<text x="989" y="309" class="s">Conversa privada;</text>
-<text x="989" y="328" class="s">canal a confirmar</text>
+<text x="989" y="309" class="s">Conversa privada</text>
+<text x="989" y="328" class="s">com o bot</text>
 <rect x="975" y="430" width="200" height="90" rx="5" fill="#0c0d0e" stroke="#0c0d0e" stroke-width="1.5"/>
 <text x="989" y="457" class="h w">Pessoa</text>
-<text x="989" y="479" class="s w">Aprova ou recusa e</text>
-<text x="989" y="498" class="s w">escreve o título</text>
+<text x="989" y="479" class="s w">Aprova, muda o</text>
+<text x="989" y="498" class="s w">título ou recusa</text>
 <rect x="975" y="600" width="200" height="72" rx="5" fill="#d8dadd" stroke="#0c0d0e" stroke-width="1.5"/>
 <text x="989" y="627" class="h">Canal do WhatsApp</text>
 <text x="989" y="649" class="s">Quem segue as ofertas</text>

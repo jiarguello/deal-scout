@@ -6,7 +6,7 @@ O Mac Mini não pode ficar aberto para a internet. Já existe uma VPS com Promet
 
 ## Decisão
 
-A VPS só monitora. O Mac Mini envia as métricas, e a VPS alerta quando elas param de chegar ou quando passam 24 horas sem busca concluída.
+A VPS só monitora. O Mac Mini envia as métricas, e a VPS alerta quando elas param de chegar ou quando passam 15 horas sem busca concluída. As buscas são às 7h, 11h e 17h, então o maior intervalo normal é de 14 horas.
 
 O programa, o banco e as senhas ficam no Mac Mini.
 
